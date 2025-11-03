@@ -1,0 +1,1198 @@
+Frozen({'Times': <xarray.Variable (Time: 1)> Size: 19B
+[1 values with dtype=|S19], 'XLAT': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LATITUDE, SOUTH IS NEGATIVE
+    units:        degree_north
+    stagger:      , 'XLONG': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LONGITUDE, WEST IS NEGATIVE
+    units:        degree_east
+    stagger:      , 'LU_INDEX': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LAND USE CATEGORY
+    units:        
+    stagger:      , 'ZNU': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  eta values on half (mass) levels
+    units:        
+    stagger:      , 'ZNW': <xarray.Variable (Time: 1, bottom_top_stag: 33)> Size: 132B
+[33 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  eta values on full (w) levels
+    units:        
+    stagger:      Z, 'ZS': <xarray.Variable (Time: 1, soil_layers_stag: 4)> Size: 16B
+[4 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  DEPTHS OF CENTERS OF SOIL LAYERS
+    units:        m
+    stagger:      Z, 'DZS': <xarray.Variable (Time: 1, soil_layers_stag: 4)> Size: 16B
+[4 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  THICKNESSES OF SOIL LAYERS
+    units:        m
+    stagger:      Z, 'VAR_SSO': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  variance of subgrid-scale orography
+    units:        m2
+    stagger:      , 'U': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east_stag: 256)> Size: 5MB
+[1286144 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  x-wind component
+    units:        m s-1
+    stagger:      X, 'V': <xarray.Variable (Time: 1, bottom_top: 32, south_north_stag: 158, west_east: 255)> Size: 5MB
+[1289280 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  y-wind component
+    units:        m s-1
+    stagger:      Y, 'W': <xarray.Variable (Time: 1, bottom_top_stag: 33, south_north: 157, west_east: 255)> Size: 5MB
+[1321155 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  z-wind component
+    units:        m s-1
+    stagger:      Z, 'PH': <xarray.Variable (Time: 1, bottom_top_stag: 33, south_north: 157, west_east: 255)> Size: 5MB
+[1321155 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  perturbation geopotential
+    units:        m2 s-2
+    stagger:      Z, 'PHB': <xarray.Variable (Time: 1, bottom_top_stag: 33, south_north: 157, west_east: 255)> Size: 5MB
+[1321155 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  base-state geopotential
+    units:        m2 s-2
+    stagger:      Z, 'T': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  perturbation potential temperature theta-t0
+    units:        K
+    stagger:      , 'THM': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  either 1) pert moist pot temp=(1+Rv/Rd Qv)*(theta)-T0, or 2...
+    units:        K
+    stagger:      , 'HFX_FORCE': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  SCM ideal surface sensible heat flux
+    units:        W m-2
+    stagger:      , 'LH_FORCE': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  SCM ideal surface latent heat flux
+    units:        W m-2
+    stagger:      , 'TSK_FORCE': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  SCM ideal surface skin temperature
+    units:        W m-2
+    stagger:      , 'HFX_FORCE_TEND': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  SCM ideal surface sensible heat flux tendency
+    units:        W m-2 s-1
+    stagger:      , 'LH_FORCE_TEND': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  SCM ideal surface latent heat flux tendency
+    units:        W m-2 s-1
+    stagger:      , 'TSK_FORCE_TEND': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  SCM ideal surface skin temperature tendency
+    units:        W m-2 s-1
+    stagger:      , 'MU': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  perturbation dry air mass in column
+    units:        Pa
+    stagger:      , 'MUB': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  base state dry air mass in column
+    units:        Pa
+    stagger:      , 'NEST_POS': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  -
+    units:        -
+    stagger:      , 'P': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  perturbation pressure
+    units:        Pa
+    stagger:      , 'PB': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  BASE STATE PRESSURE
+    units:        Pa
+    stagger:      , 'FNM': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  upper weight for vertical stretching
+    units:        
+    stagger:      , 'FNP': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  lower weight for vertical stretching
+    units:        
+    stagger:      , 'RDNW': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  inverse d(eta) values between full (w) levels
+    units:        
+    stagger:      , 'RDN': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  inverse d(eta) values between half (mass) levels
+    units:        
+    stagger:      , 'DNW': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  d(eta) values between full (w) levels
+    units:        
+    stagger:      , 'DN': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  d(eta) values between half (mass) levels
+    units:        
+    stagger:      , 'CFN': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  extrapolation constant
+    units:        
+    stagger:      , 'CFN1': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  extrapolation constant
+    units:        
+    stagger:      , 'THIS_IS_AN_IDEAL_RUN': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  0  
+    description:  T/F flag: this is an ARW ideal simulation
+    units:        -
+    stagger:      , 'P_HYD': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  hydrostatic pressure
+    units:        Pa
+    stagger:      , 'Q2': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  QV at 2 M
+    units:        kg kg-1
+    stagger:      , 'T2': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  TEMP at 2 M
+    units:        K
+    stagger:      , 'TH2': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  POT TEMP at 2 M
+    units:        K
+    stagger:      , 'PSFC': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SFC PRESSURE
+    units:        Pa
+    stagger:      , 'U10': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  U at 10 M
+    units:        m s-1
+    stagger:      , 'V10': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  V at 10 M
+    units:        m s-1
+    stagger:      , 'RDX': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  INVERSE X GRID LENGTH
+    units:        m-1
+    stagger:      , 'RDY': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  INVERSE Y GRID LENGTH
+    units:        m-1
+    stagger:      , 'AREA2D': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Horizontal grid cell area, using dx, dy, and map factors
+    units:        m2
+    stagger:      , 'DX2D': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Horizontal grid distance: sqrt(area2d)
+    units:        m
+    stagger:      , 'RESM': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  TIME WEIGHT CONSTANT FOR SMALL STEPS
+    units:        
+    stagger:      , 'ZETATOP': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  ZETA AT MODEL TOP
+    units:        
+    stagger:      , 'CF1': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  2nd order extrapolation constant
+    units:        
+    stagger:      , 'CF2': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  2nd order extrapolation constant
+    units:        
+    stagger:      , 'CF3': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  2nd order extrapolation constant
+    units:        
+    stagger:      , 'ITIMESTEP': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  0  
+    description:  
+    units:        
+    stagger:      , 'XTIME': <xarray.Variable (Time: 1)> Size: 8B
+[1 values with dtype=datetime64[ns]]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  minutes since 2011-09-25 00:00:00
+    stagger:      , 'QVAPOR': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  Water vapor mixing ratio
+    units:        kg kg-1
+    stagger:      , 'QCLOUD': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  Cloud water mixing ratio
+    units:        kg kg-1
+    stagger:      , 'QRAIN': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  Rain water mixing ratio
+    units:        kg kg-1
+    stagger:      , 'SHDMAX': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ANNUAL MAX VEG FRACTION
+    units:        
+    stagger:      , 'SHDMIN': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ANNUAL MIN VEG FRACTION
+    units:        
+    stagger:      , 'SNOALB': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ANNUAL MAX SNOW ALBEDO IN FRACTION
+    units:        
+    stagger:      , 'TSLB': <xarray.Variable (Time: 1, soil_layers_stag: 4, south_north: 157, west_east: 255)> Size: 641kB
+[160140 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  SOIL TEMPERATURE
+    units:        K
+    stagger:      Z, 'SMOIS': <xarray.Variable (Time: 1, soil_layers_stag: 4, south_north: 157, west_east: 255)> Size: 641kB
+[160140 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  SOIL MOISTURE
+    units:        m3 m-3
+    stagger:      Z, 'SH2O': <xarray.Variable (Time: 1, soil_layers_stag: 4, south_north: 157, west_east: 255)> Size: 641kB
+[160140 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  SOIL LIQUID WATER
+    units:        m3 m-3
+    stagger:      Z, 'SMCREL': <xarray.Variable (Time: 1, soil_layers_stag: 4, south_north: 157, west_east: 255)> Size: 641kB
+[160140 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  RELATIVE SOIL MOISTURE
+    units:        
+    stagger:      Z, 'SEAICE': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SEA ICE FLAG
+    units:        
+    stagger:      , 'XICEM': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SEA ICE FLAG (PREVIOUS STEP)
+    units:        
+    stagger:      , 'SFROFF': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SURFACE RUNOFF
+    units:        mm
+    stagger:      , 'UDROFF': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  UNDERGROUND RUNOFF
+    units:        mm
+    stagger:      , 'IVGTYP': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  XY 
+    description:  DOMINANT VEGETATION CATEGORY
+    units:        
+    stagger:      , 'ISLTYP': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  XY 
+    description:  DOMINANT SOIL CATEGORY
+    units:        
+    stagger:      , 'VEGFRA': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  VEGETATION FRACTION
+    units:        
+    stagger:      , 'GRDFLX': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  GROUND HEAT FLUX
+    units:        W m-2
+    stagger:      , 'ACGRDFLX': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED GROUND HEAT FLUX
+    units:        J m-2
+    stagger:      , 'ACSNOM': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED MELTED SNOW
+    units:        kg m-2
+    stagger:      , 'SNOW': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SNOW WATER EQUIVALENT
+    units:        kg m-2
+    stagger:      , 'SNOWH': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  PHYSICAL SNOW DEPTH
+    units:        m
+    stagger:      , 'CANWAT': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  CANOPY WATER
+    units:        kg m-2
+    stagger:      , 'SSTSK': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SKIN SEA SURFACE TEMPERATURE
+    units:        K
+    stagger:      , 'COSZEN': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  COS of SOLAR ZENITH ANGLE
+    units:        dimensionless
+    stagger:      , 'LAI': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LEAF AREA INDEX
+    units:        m-2/m-2
+    stagger:      , 'DTAUX3D': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  LOCAL U GWDO STRESS
+    units:        m s-1
+    stagger:      , 'DTAUY3D': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  LOCAL V GWDO STRESS
+    units:        m s-1
+    stagger:      , 'DUSFCG': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  COLUMN-INTEGRATED U GWDO STRESS
+    units:        Pa m s-1
+    stagger:      , 'DVSFCG': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  COLUMN-INTEGRATED V GWDO STRESS
+    units:        Pa m s-1
+    stagger:      , 'VAR': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC VARIANCE
+    units:        
+    stagger:      , 'CON': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC CONVEXITY
+    units:        
+    stagger:      , 'OA1': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC DIRECTION ASYMMETRY FUNCTION
+    units:        
+    stagger:      , 'OA2': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC DIRECTION ASYMMETRY FUNCTION
+    units:        
+    stagger:      , 'OA3': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC DIRECTION ASYMMETRY FUNCTION
+    units:        
+    stagger:      , 'OA4': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC DIRECTION ASYMMETRY FUNCTION
+    units:        
+    stagger:      , 'OL1': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC DIRECTION ASYMMETRY FUNCTION
+    units:        
+    stagger:      , 'OL2': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC DIRECTION ASYMMETRY FUNCTION
+    units:        
+    stagger:      , 'OL3': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC DIRECTION ASYMMETRY FUNCTION
+    units:        
+    stagger:      , 'OL4': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  OROGRAPHIC DIRECTION ASYMMETRY FUNCTION
+    units:        
+    stagger:      , 'MAPFAC_M': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on mass grid
+    units:        
+    stagger:      , 'MAPFAC_U': <xarray.Variable (Time: 1, south_north: 157, west_east_stag: 256)> Size: 161kB
+[40192 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on u-grid
+    units:        
+    stagger:      X, 'MAPFAC_V': <xarray.Variable (Time: 1, south_north_stag: 158, west_east: 255)> Size: 161kB
+[40290 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on v-grid
+    units:        
+    stagger:      Y, 'MAPFAC_MX': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on mass grid, x direction
+    units:        
+    stagger:      , 'MAPFAC_MY': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on mass grid, y direction
+    units:        
+    stagger:      , 'MAPFAC_UX': <xarray.Variable (Time: 1, south_north: 157, west_east_stag: 256)> Size: 161kB
+[40192 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on u-grid, x direction
+    units:        
+    stagger:      X, 'MAPFAC_UY': <xarray.Variable (Time: 1, south_north: 157, west_east_stag: 256)> Size: 161kB
+[40192 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on u-grid, y direction
+    units:        
+    stagger:      X, 'MAPFAC_VX': <xarray.Variable (Time: 1, south_north_stag: 158, west_east: 255)> Size: 161kB
+[40290 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on v-grid, x direction
+    units:        
+    stagger:      Y, 'MF_VX_INV': <xarray.Variable (Time: 1, south_north_stag: 158, west_east: 255)> Size: 161kB
+[40290 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Inverse map scale factor on v-grid, x direction
+    units:        
+    stagger:      Y, 'MAPFAC_VY': <xarray.Variable (Time: 1, south_north_stag: 158, west_east: 255)> Size: 161kB
+[40290 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Map scale factor on v-grid, y direction
+    units:        
+    stagger:      Y, 'F': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Coriolis sine latitude term
+    units:        s-1
+    stagger:      , 'E': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Coriolis cosine latitude term
+    units:        s-1
+    stagger:      , 'SINALPHA': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Local sine of map rotation
+    units:        
+    stagger:      , 'COSALPHA': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Local cosine of map rotation
+    units:        
+    stagger:      , 'HGT': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  Terrain Height
+    units:        m
+    stagger:      , 'TSK': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SURFACE SKIN TEMPERATURE
+    units:        K
+    stagger:      , 'P_TOP': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  PRESSURE TOP OF THE MODEL
+    units:        Pa
+    stagger:      , 'GOT_VAR_SSO': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  0  
+    description:  whether VAR_SSO was included in WPS output (beginning V3.4)
+    units:        
+    stagger:      , 'T00': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  BASE STATE TEMPERATURE
+    units:        K
+    stagger:      , 'P00': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  BASE STATE PRESSURE
+    units:        Pa
+    stagger:      , 'TLP': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  BASE STATE LAPSE RATE
+    units:        
+    stagger:      , 'TISO': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  TEMP AT WHICH THE BASE T TURNS CONST
+    units:        K
+    stagger:      , 'TLP_STRAT': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  BASE STATE LAPSE RATE (DT/D(LN(P)) IN STRATOSPHERE
+    units:        K
+    stagger:      , 'P_STRAT': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  BASE STATE PRESSURE AT BOTTOM OF STRATOSPHERE
+    units:        Pa
+    stagger:      , 'MAX_MSFTX': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  Max map factor in domain
+    units:        
+    stagger:      , 'MAX_MSFTY': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  0  
+    description:  Max map factor in domain
+    units:        
+    stagger:      , 'RAINC': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED TOTAL CUMULUS PRECIPITATION
+    units:        mm
+    stagger:      , 'RAINSH': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED SHALLOW CUMULUS PRECIPITATION
+    units:        mm
+    stagger:      , 'RAINNC': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED TOTAL GRID SCALE PRECIPITATION
+    units:        mm
+    stagger:      , 'SNOWNC': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED TOTAL GRID SCALE SNOW AND ICE
+    units:        mm
+    stagger:      , 'GRAUPELNC': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED TOTAL GRID SCALE GRAUPEL
+    units:        mm
+    stagger:      , 'HAILNC': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED TOTAL GRID SCALE HAIL
+    units:        mm
+    stagger:      , 'CLDFRA': <xarray.Variable (Time: 1, bottom_top: 32, south_north: 157, west_east: 255)> Size: 5MB
+[1281120 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XYZ
+    description:  CLOUD FRACTION
+    units:        
+    stagger:      , 'SWDOWN': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  DOWNWARD SHORT WAVE FLUX AT GROUND SURFACE
+    units:        W m-2
+    stagger:      , 'GLW': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  DOWNWARD LONG WAVE FLUX AT GROUND SURFACE
+    units:        W m-2
+    stagger:      , 'SWNORM': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  NORMAL SHORT WAVE FLUX AT GROUND SURFACE (SLOPE-DEPENDENT)
+    units:        W m-2
+    stagger:      , 'OLR': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  TOA OUTGOING LONG WAVE
+    units:        W m-2
+    stagger:      , 'XLAT_U': <xarray.Variable (Time: 1, south_north: 157, west_east_stag: 256)> Size: 161kB
+[40192 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LATITUDE, SOUTH IS NEGATIVE
+    units:        degree_north
+    stagger:      X, 'XLONG_U': <xarray.Variable (Time: 1, south_north: 157, west_east_stag: 256)> Size: 161kB
+[40192 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LONGITUDE, WEST IS NEGATIVE
+    units:        degree_east
+    stagger:      X, 'XLAT_V': <xarray.Variable (Time: 1, south_north_stag: 158, west_east: 255)> Size: 161kB
+[40290 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LATITUDE, SOUTH IS NEGATIVE
+    units:        degree_north
+    stagger:      Y, 'XLONG_V': <xarray.Variable (Time: 1, south_north_stag: 158, west_east: 255)> Size: 161kB
+[40290 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LONGITUDE, WEST IS NEGATIVE
+    units:        degree_east
+    stagger:      Y, 'ALBEDO': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ALBEDO
+    units:        -
+    stagger:      , 'CLAT': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  COMPUTATIONAL GRID LATITUDE, SOUTH IS NEGATIVE
+    units:        degree_north
+    stagger:      , 'ALBBCK': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  BACKGROUND ALBEDO
+    units:        
+    stagger:      , 'EMISS': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SURFACE EMISSIVITY
+    units:        
+    stagger:      , 'NOAHRES': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  RESIDUAL OF THE NOAH SURFACE ENERGY BUDGET
+    units:        W m{-2}
+    stagger:      , 'TMN': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SOIL TEMPERATURE AT LOWER BOUNDARY
+    units:        K
+    stagger:      , 'XLAND': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LAND MASK (1 FOR LAND, 2 FOR WATER)
+    units:        
+    stagger:      , 'UST': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  U* IN SIMILARITY THEORY
+    units:        m s-1
+    stagger:      , 'PBLH': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  PBL HEIGHT
+    units:        m
+    stagger:      , 'HFX': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  UPWARD HEAT FLUX AT THE SURFACE
+    units:        W m-2
+    stagger:      , 'QFX': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  UPWARD MOISTURE FLUX AT THE SURFACE
+    units:        kg m-2 s-1
+    stagger:      , 'LH': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LATENT HEAT FLUX AT THE SURFACE
+    units:        W m-2
+    stagger:      , 'ACHFX': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED UPWARD HEAT FLUX AT THE SURFACE
+    units:        J m-2
+    stagger:      , 'ACLHF': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  ACCUMULATED UPWARD LATENT HEAT FLUX AT THE SURFACE
+    units:        J m-2
+    stagger:      , 'SNOWC': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  FLAG INDICATING SNOW COVERAGE (1 FOR SNOW COVER)
+    units:        
+    stagger:      , 'SR': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  fraction of frozen precipitation
+    units:        -
+    stagger:      , 'SAVE_TOPO_FROM_REAL': <xarray.Variable (Time: 1)> Size: 4B
+[1 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  0  
+    description:  1=original topo from real/0=topo modified by WRF
+    units:        flag
+    stagger:      , 'ISEEDARR_SPPT': <xarray.Variable (Time: 1, seed_dim_stag: 8)> Size: 32B
+[8 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  Z  
+    description:  Array to hold seed for restart, SPPT
+    units:        
+    stagger:      Z, 'ISEEDARR_SKEBS': <xarray.Variable (Time: 1, seed_dim_stag: 8)> Size: 32B
+[8 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  Z  
+    description:  Array to hold seed for restart, SKEBS
+    units:        
+    stagger:      Z, 'ISEEDARR_RAND_PERTURB': <xarray.Variable (Time: 1, seed_dim_stag: 8)> Size: 32B
+[8 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  Z  
+    description:  Array to hold seed for restart, RAND_PERT
+    units:        
+    stagger:      Z, 'ISEEDARRAY_SPP_CONV': <xarray.Variable (Time: 1, seed_dim_stag: 8)> Size: 32B
+[8 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  Z  
+    description:  Array to hold seed for restart, RAND_PERT2
+    units:        
+    stagger:      Z, 'ISEEDARRAY_SPP_PBL': <xarray.Variable (Time: 1, seed_dim_stag: 8)> Size: 32B
+[8 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  Z  
+    description:  Array to hold seed for restart, RAND_PERT3
+    units:        
+    stagger:      Z, 'ISEEDARRAY_SPP_LSM': <xarray.Variable (Time: 1, seed_dim_stag: 8)> Size: 32B
+[8 values with dtype=int32]
+Attributes:
+    FieldType:    106
+    MemoryOrder:  Z  
+    description:  Array to hold seed for restart, RAND_PERT4
+    units:        
+    stagger:      Z, 'C1H': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  half levels, c1h = d bf / d eta, using znw
+    units:        Dimensionless
+    stagger:      , 'C2H': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  half levels, c2h = (1-c1h)*(p0-pt)
+    units:        Pa
+    stagger:      , 'C1F': <xarray.Variable (Time: 1, bottom_top_stag: 33)> Size: 132B
+[33 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  full levels, c1f = d bf / d eta, using znu
+    units:        Dimensionless
+    stagger:      Z, 'C2F': <xarray.Variable (Time: 1, bottom_top_stag: 33)> Size: 132B
+[33 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  full levels, c2f = (1-c1f)*(p0-pt)
+    units:        Pa
+    stagger:      Z, 'C3H': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  half levels, c3h = bh
+    units:        Dimensionless
+    stagger:      , 'C4H': <xarray.Variable (Time: 1, bottom_top: 32)> Size: 128B
+[32 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  half levels, c4h = (eta-bh)*(p0-pt), using znu
+    units:        Pa
+    stagger:      , 'C3F': <xarray.Variable (Time: 1, bottom_top_stag: 33)> Size: 132B
+[33 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  full levels, c3f = bf
+    units:        Dimensionless
+    stagger:      Z, 'C4F': <xarray.Variable (Time: 1, bottom_top_stag: 33)> Size: 132B
+[33 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  Z  
+    description:  full levels, c4f = (eta-bf)*(p0-pt), using znw
+    units:        Pa
+    stagger:      Z, 'PCB': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  base state dry air mass in column
+    units:        Pa
+    stagger:      , 'PC': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  perturbation dry air mass in column
+    units:        Pa
+    stagger:      , 'LANDMASK': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LAND MASK (1 FOR LAND, 0 FOR WATER)
+    units:        
+    stagger:      , 'LAKEMASK': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  LAKE MASK (1 FOR LAKE, 0 FOR NON-LAKE)
+    units:        
+    stagger:      , 'SST': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SEA SURFACE TEMPERATURE
+    units:        K
+    stagger:      , 'SST_INPUT': <xarray.Variable (Time: 1, south_north: 157, west_east: 255)> Size: 160kB
+[40035 values with dtype=float32]
+Attributes:
+    FieldType:    104
+    MemoryOrder:  XY 
+    description:  SEA SURFACE TEMPERATURE FROM WRFLOWINPUT FILE
+    units:        K
+    stagger:      })
